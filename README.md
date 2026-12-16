@@ -2,40 +2,31 @@
 
 **Skill-orquestradora de agência multi-especialista para o mercado brasileiro.**
 
-Inspirada em estruturas tipo [agency-agents](https://github.com/msitarzewski/agency-agents) e skill-suites de marketing, mas **não** é um dump de 200 personas genéricas. É um sistema de **divisões** com:
+**v1.1.0** — todas as divisões em profundidade de playbook (frameworks, métricas, anti-padrões, handoffs).
 
-- contexto **BR** (LGPD, WhatsApp, CNPJ, GEO/AEO, Pix, cultura comercial)
-- **critical evaluation** obrigatória em decisões materiais
-- ponte para skills profundas (`organic-visibility-br`, `prospeccao-humanizada-br`, `anti-slop-strict`, `loop-engineering`, …)
-- preparo para **agentes de IA** no funil (citabilidade, consistência, handoff humano)
+## O que há em cada divisão (avançado)
+
+| Divisão | Conteúdo de elite |
+|---------|-------------------|
+| Estratégia | ICP falsificável, árvore de oportunidades, apostas com kill criteria |
+| Comercial | MEDDIC/MEDDPICC + SPIN + Challenger + signal-based outbound BR |
+| Marketing | SEO + GEO/AEO (probes, entidade, E-E-A-T), paid guardrails, LGPD |
+| Produto | Continuous Discovery (Torres), OST, assumption tests |
+| Design | Tese visual, sistema, anti-slop, estados |
+| Engenharia | Done testável, agentes com allowlist, Pix/WhatsApp, observabilidade |
+| Dados | Árvore de métricas, experimentos, anti-vaidade |
+| Operações | WIP, multi-cliente, governança de IA |
+| Atendimento | WhatsApp + IA transparente + handoff + health |
+| Compliance | LGPD operacional, plataformas, claims, criativo IA |
+
+Cross-cutting: critical evaluation + contexto de agentes de IA no BR.
 
 ## Install
 
 ```bash
 git clone https://github.com/vinimrdi/agencia-agentes-br ~/.claude/skills/agencia-agentes-br
+# ou atualizar:
+cd ~/.claude/skills/agencia-agentes-br && git pull
 ```
 
-## Divisões
-
-`estrategia` · `comercial` · `marketing` · `produto` · `design` · `engenharia` · `dados` · `operacoes` · `atendimento` · `compliance`
-
-Cross-cutting: `references/critical-evaluation.md`, `references/contexto-ia-agentes-br.md`.
-
-## Uso
-
-1. Brief mínimo (`assets/modelo-brief.md`)
-2. Ativar 1–3 divisões
-3. Critical evaluation em planos de risco
-4. Síntese 48h / 30d / 90d (`assets/modelo-sintese-executiva.md`)
-5. Handoff para skill profunda ou humano
-
-## Fontes de desenho (conceitos)
-
-- agency-agents (roster, template mission/workflow/metrics)
-- skill-suites / marketing skills (router + specialists)
-- práticas BR 2025–26: GEO, agentic commerce, WhatsApp first-response, governança de IA em agências (ABAP e mercado)
-- critical-evaluation / reality-checker (veredito, pre-mortem, evidência)
-
-## Versão
-
-**1.0.0** — Orquestração BR + divisões + critical evaluation + contexto agentes de IA.
+Repo: https://github.com/vinimrdi/agencia-agentes-br
