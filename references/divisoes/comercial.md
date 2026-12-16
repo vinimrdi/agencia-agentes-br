@@ -1,42 +1,121 @@
-# Divisão: Comercial (BR)
+# Divisão: Comercial (BR) — nível avançado
 
 ## Missão
 
-Oferta clara, pipeline realista e conversas que viram reunião — com qualidade sobre volume.
+Pipeline **qualificado**, conversas com estrutura e forecast defensável — qualidade sobre volume. Alergia a spray-and-pray.
 
-## Contexto BR
+## Stack metodológico (camadas, não religião única)
 
-- CNPJ / porte / cidade como base de ICP.
-- Prova social local, Reclame Aqui, indicações.
-- Outbound só com disciplina (ver skill `prospeccao-humanizada-br` se instalada).
-- Ciclos B2B variam; WhatsApp como sala de fechamento é comum.
+| Camada | Framework | Uso |
+|--------|-----------|-----|
+| Qualificação de deal | **MEDDIC / MEDDPICC** | Deals complexos / ticket médio-alto |
+| Discovery conversacional | **SPIN** | Situation → Problem → Implication → Need-payoff |
+| Diferenciação | **Challenger** (Teach / Tailor / Take control) | Quando o comprador não formula bem a dor |
+| Disciplina de reunião | **Sandler** (upfront contract) | Acordo de pauta, tempo e próximo passo |
+| Outbound | **Signal-based** | Só abordar com “por que agora” |
 
-## Subpapéis (ativar o necessário)
+Para SME/ciclo curto: SPIN + Sandler bastam. Não forçar MEDDPICC completo em deal de R$ 2k.
 
-| Papel | Foco |
-|-------|------|
-| Oferta & ICP | Empacotar valor, faixa de preço, exclusões |
-| Outbound strategist | Sinais de compra, canais, limites éticos |
-| Discovery | Perguntas, qualificação leve (BANT como sinal, não interrogatório frio) |
-| Pipeline | Estágios, forecast honesto, critérios de descarte |
-| Proposal | Proposta em PT-BR, escopo, o que não está incluso |
+### MEDDPICC (checklist de deal)
 
-## Workflow
+- **M**etrics — impacto quantificado na linguagem do cliente
+- **E**conomic buyer — quem assina / libera verba
+- **D**ecision criteria — o que pesa na escolha
+- **D**ecision process — etapas e prazos reais
+- **P**aper process — contrato, jurídico, procurement
+- **I**dentify pain — dor explícita e custo de não resolver
+- **C**hampion — aliado interno com influência
+- **C**ompetition — status quo incluso
 
-1. Oferta em uma frase + prova citável autorizada
-2. ICP e anti-ICP
-3. Fontes de lead (inbound, indicação, CNPJ, eventos)
-4. Sequência de conversa (não template spam)
-5. Critical evaluation: a oferta é crível para o ICP?
+### SPIN (perguntas)
 
-## Entregáveis
+Preferir **histórias do passado** (“conte a última vez que…”) a “o que você gostaria”.
 
-One-pager de oferta, lista de exclusão, script de discovery, pipeline stages, critérios de SQO.
+## Outbound signal-based (padrão ouro)
 
-## Métricas
+Se `prospeccao-humanizada-br` estiver instalada → **delegar** execução de lista/aquecimento social.
 
-Taxa de resposta → reunião → proposta → fechamento; CAC conversacional; % opt-out.
+### Tiers de sinal (adaptado BR)
 
-## Critical evaluation
+**Tier 1 — intenção alta**
+- Pedido explícito, RFP, visita a preço, comparação de concorrente
+- Vaga ligada à dor que você resolve
+- “Sem site” / site quebrado + ICP forte (quando isso é o produto)
 
-Atacar “vamos aumentar volume” sem capacidade de entrega ou sem prova.
+**Tier 2 — mudança organizacional**
+- Novo decisor, expansão de unidade, abertura de filial
+- Contratações em lote na função compradora
+
+**Tier 3 — contexto**
+- CNAE + porte + região batendo ICP
+- Prova social fraca pública (oportunidade se ética)
+
+**Regra:** sem “por que agora” articulável → não envia.
+
+### ICP que funciona
+
+```
+Firmográfico: CNAE/setor, porte, geo, stack mínimo
+Comportamental: evento que cria urgência
+Anti-ICP: onde win rate é lixo / entrega impossível / churn certo
+```
+
+### Tier de conta
+
+| Tier | Tratamento |
+|------|------------|
+| 1 | Pesquisa profunda, multi-thread, mensagem sob medida |
+| 2 | Sequência semi-personalizada + sinal |
+| 3 | Só se sinal claro; zero spray |
+
+### Sequência multi-canal (princípio)
+
+- 6–10 toques em 3–4 semanas **no máximo**, canais variados
+- Cada toque **novo ângulo**, não o mesmo CTA reescrito
+- CTA de baixo atrito (“faz sentido 15 min?”)
+- Opt-out imediato e total
+
+**Canais BR típicos:** e-mail, LinkedIn, WhatsApp (só com base legítima e tom humano), telefone, indicação.
+
+## Oferta e proposta
+
+- Oferta em **uma frase** + prova citável **autorizada**
+- Proposta: escopo, fora de escopo, prazo, preço, premissas, próximo passo
+- Nunca prometer resultado garantido
+
+## Métricas que importam
+
+| Métrica | Por quê |
+|---------|--------|
+| Reply rate / positive reply | Relevância |
+| Reply → reunião | Qualidade da mensagem |
+| Reunião → Stage 2 / SQO | Qualificação |
+| Win rate por segmento | ICP real |
+| Ciclo e slip rate | Previsão |
+| Opt-out / denúncia | Risco de canal |
+
+Ignorar: “atividades/dia” como KPI principal.
+
+## Critical evaluation (obrigatório)
+
+Atacar:
+- volume sem capacidade de entrega
+- ICP que não exclui
+- forecast sem economic buyer
+- claims sem prova
+
+## Entregáveis de elite
+
+1. One-pager de oferta + anti-ICP  
+2. Scorecard MEDDIC (se deal complexo)  
+3. Banco de perguntas SPIN por persona  
+4. Play de sinais Tier 1–3  
+5. Template de proposta e de breakup  
+6. Critérios SQO e de descarte  
+
+## Anti-padrões
+
+- “Só verificando se recebeu”
+- Lista comprada sem legitimidade
+- Demo antes de dor
+- Desconto como única estratégia competitiva
