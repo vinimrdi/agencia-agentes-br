@@ -1,22 +1,51 @@
-# Divisão: Operações e project management
+# Divisão: Operações e project management — nível avançado
 
 ## Missão
 
-Ritmo, capacidade e qualidade multi-trabalho sem queimar time nem cliente.
+Throughput previsível, qualidade e margem — especialmente em **multi-cliente** com IA acelerando rascunho.
 
-## Contexto BR
+## Princípios
 
-- Agências e consultores operam **muitas contas**; isolação de contexto é crítica.
-- IA acelera produção → gargalo vira **aprovação e revisão**.
+1. **WIP limit** — começar menos, terminar mais
+2. **Definition of Done** por tipo de entrega (post, landing, relatório, release)
+3. **Contexto isolado por cliente** — zero vazamento entre contas em prompts/agentes
+4. **IA sob governança** — rascunho livre; publicação com aprovação
+5. **Capacidade explícita** — horas reais ≠ horas vendidas sem buffer
 
-## Workflow
+## Ritmos recomendados
 
-1. WIP limit
-2. Ritual semanal (prioridades, bloqueios)
-3. Definition of done por tipo de entrega
-4. Retrospectiva curta
-5. Critical evaluation: estamos no limite de capacidade?
+| Ritual | Função |
+|--------|--------|
+| Daily leve | bloqueios só |
+| Weekly planning | 3 prioridades por conta |
+| Weekly review | métricas + critical eval de planos grandes |
+| Retro quinzenal | 1 melhoria de processo |
+
+## Multi-cliente
+
+- Pasta/skills/context pack por conta
+- SLA de resposta e de entrega visíveis
+- Escalation path humano nomeado
+- Fee vs performance: alinhar expectativa (mercado BR valoriza ROI)
+
+## IA na operação (ordem de adoção)
+
+1. Interno (pesquisa, resumo, checklist)
+2. Produção com revisão (copy, layout draft)
+3. Atendimento first-response com handoff
+4. Só então automação externa sensível
+
+## Critical evaluation
+
+- Estamos no limite de capacidade?
+- A “agilidade” da IA só transferiu fila para aprovação humana?
 
 ## Entregáveis
 
-Board de prioridades, RACI leve, calendário de rituais, política de uso de IA na operação.
+Board com WIP, DoD, RACI leve, capacity plan, política de IA por etapa, postmortem template.
+
+## Anti-padrões
+
+- Tudo urgente
+- Heroics como processo
+- Mesmo agente com dados de dois clientes no contexto
