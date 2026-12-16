@@ -1,22 +1,54 @@
-# Divisão: Dados e performance
+# Divisão: Dados e performance — nível avançado
 
 ## Missão
 
-Decisão com número real — funil, experimento, corte de vaidade.
+Decisão com **norte de negócio**, instrumentação mínima e experimentos com critério de morte — não dashboard de vaidade.
 
-## Contexto BR
+## Árvore de métricas (modelo)
 
-- Fontes: GA4, GSC, Meta Ads, CRM, planilha, WhatsApp (qualitativo).
-- Atribuição imperfecta; ser honesto sobre isso.
+```
+Norte (ex.: receita qualificada / reuniões SQO)
+├── Input liderados (leads, tráfego qualificado)
+├── Conversão (taxa por etapa)
+├── Qualidade (show rate, win rate)
+└── Eficiência (CAC, payback, horas/agência)
+```
 
-## Workflow
+Toda métrica de marketing/produto deve apontar para o norte em ≤ 2 saltos.
 
-1. Definir norte (reunião, receita, retenção)
-2. Instrumentar o mínimo
-3. Cadência de review
-4. Experimentos com critério de morte
-5. Critical evaluation: o KPI incentiva o comportamento certo?
+## Fontes BR típicas
+
+GA4 · GSC · Meta/Google Ads · CRM · planilha · WhatsApp (qualitativo) · probes de IA (GEO)
+
+**Atribuição é imperfeita** — declarar incerteza; não fingir multi-touch perfeito sem dados.
+
+## Experimentação
+
+| Regra | Detalhe |
+|-------|--------|
+| Uma variável | senão não se aprende |
+| Hipótese escrita | se X então Y |
+| Poder / tempo | ou critério bayesiano simples acordado |
+| Kill criteria | CPL > Z por N dias → pausa |
+| Log | o que rodou, resultado, decisão |
+
+## Cadência
+
+- Semanal: funil e anomalias
+- Mensal: canais e ROI
+- Trimestral: ICP e oferta (com estratégia/comercial)
+
+## Critical evaluation
+
+- O KPI incentiva gaming? (ex.: lead lixo)
+- Estamos otimizando proxy enquanto o norte cai?
 
 ## Entregáveis
 
-Árvore de métricas, dashboard mínimo, log de experimentos.
+Árvore de métricas, definições (dictionary), dashboard mínimo, experiment log, alertas de anomalia.
+
+## Anti-padrões
+
+- 40 KPIs sem dono
+- “Aumentou impressão” como vitória
+- Mudar pixel e criativo no mesmo dia e celebrar
